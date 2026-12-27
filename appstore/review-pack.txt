@@ -1,0 +1,26 @@
+Hello App Review team - the information requested for new app submissions under Guideline 2.1 is provided up front below.
+
+1) SCREEN RECORDING
+A screen recording showing the app launching and the typical user flow (Home with the directory counts -> Getaways category -> a full offer detail with its terms and last-verified dates -> Who Qualifies filtered by role -> search -> the claim hand-off that opens the provider's official site in the browser) is hosted here:
+https://mergifystudios.com/responderdeals/review-walkthrough.mp4
+The app has no account registration, no login, and no user-generated content, so those flows do not exist in the app. The app is free and every feature is available to every user; the recording shows the full feature set working.
+
+2) PURPOSE AND TARGET AUDIENCE
+ResponderDeals: Discounts is the free companion app of ResponderDeals.com, a directory of discounts, free getaways, free programs and free tickets offered to first responders by third-party providers. Every offer in the directory was checked against the provider's own site before publication and shows its last-verified date in the app. The audience is firefighters, EMS and paramedics, police and law enforcement, 911 dispatchers, corrections staff, retired responders, volunteers, and their families.
+
+3) SETUP AND ACCESS
+No setup, no account, no login, and no credentials are required. Launch the app and browse the directory. The directory is bundled in the app, so it works fully offline; when the device is online, the app fetches the current directory from the developer's own website (see section 4) so listings stay current between app releases.
+
+4) EXTERNAL SERVICES
+One read-only fetch: on launch, and when the user taps refresh on the More screen, the app downloads https://responderdeals.com/listings.json - a public directory file published by the developer's own website - and adopts it only if it validates and is at least as complete as the bundled copy. The request sends no user data: there are no accounts, no identifiers, no analytics, no advertising, no tracking, and no AI services. (The App Privacy declaration is Data Not Collected.) Tapping "claim" or an offer's provider link opens the provider's official website in the device browser; offers are redeemed with the provider under the provider's own terms, never inside the app, and the app never asks for credentials of any kind.
+
+5) REGIONAL DIFFERENCES
+The app functions identically in all regions. The directory itself lists offers from United States providers (a Florida category is included because many providers are Florida-based); each offer states its own geographic terms exactly as the provider publishes them.
+
+6) REGULATED INDUSTRY / AUTHORIZATION
+None. ResponderDeals is a directory, not a provider: it is not a government app, is not affiliated with any agency or provider, and does not sell, book, or guarantee any offer. The app states this plainly in its Honest Notes section: offers are run by the organizations listed, they can change or end, and eligibility is decided by each provider. No protected third-party material is reproduced beyond the short factual offer summaries the directory publishes on its own website.
+
+7) IN-APP PURCHASE
+There are no In-App Purchases in this app. ResponderDeals: Discounts is a free app - the companion to the free public website responderdeals.com - and every feature is included for every user. Nothing is locked, and there is no paywall.
+
+Thank you for reviewing ResponderDeals: Discounts.
